@@ -12,11 +12,6 @@
 </head>
 <body>
     <main class="admin-login flex min-h-screen items-center justify-center p-4">
-        <div class="admin-login-reveal" aria-hidden="true">
-            <span class="admin-login-reveal-text">WOAHH</span>
-            <img src="{{ asset('reality.png') }}" alt="" class="admin-login-reveal-image">
-        </div>
-
         <form method="POST" action="{{ route('login.attempt') }}" class="w-full max-w-sm space-y-6 rounded-2xl bg-gray-900/80 p-8 shadow-xl backdrop-blur-sm">
             @csrf
             <div class="space-y-2 text-center">

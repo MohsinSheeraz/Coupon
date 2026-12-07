@@ -21,6 +21,14 @@ class AdminLoginControllerTest extends TestCase
             ->assertSee('php artisan admin:sync');
     }
 
+    public function test_login_page_does_not_show_the_reveal_text_or_image(): void
+    {
+        $this->get(route('login'))
+            ->assertOk()
+            ->assertDontSee('WOAHH')
+            ->assertDontSee('reality.png');
+    }
+
     public function test_configured_admin_can_sign_in(): void
     {
         config(['admin.username' => 'admin@example.com', 'admin.password' => 'private-password']);
