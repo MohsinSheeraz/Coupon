@@ -25,6 +25,12 @@
                         <a href="/stores" class="transition-colors hover:text-citrus">Stores</a>
                     </li>
                     <li>
+                        <a href="/blogs" class="transition-colors hover:text-citrus">Blogs</a>
+                    </li>
+                    <li>
+                        <a href="/about" class="transition-colors hover:text-citrus">About Us</a>
+                    </li>
+                    <li>
                         <a href="/contact" class="transition-colors hover:text-citrus">Contact</a>
                     </li>
                 </ul>
@@ -49,8 +55,16 @@
                 </ul>
             </div>
         </div>
-        <div class="mt-12 border-t border-white/10 pt-6 text-sm">
-            <p>© {{ date('Y') }} DealzyCoup. All rights reserved.</p>
+        <div class="mt-12 flex flex-col gap-4 border-t border-white/10 pt-6 text-sm md:flex-row md:items-center md:justify-between">
+            <div>
+                <p>© {{ date('Y') }} DealzyCoup. All rights reserved.</p>
+                <p class="mt-1 text-white/50">We may earn a commission from links on this site, at no extra cost to you.</p>
+            </div>
+            <nav aria-label="Legal" class="flex flex-wrap gap-x-6 gap-y-2">
+                <a href="{{ route('privacy-policy') }}" class="transition-colors hover:text-citrus">Privacy Policy</a>
+                <a href="{{ route('terms') }}" class="transition-colors hover:text-citrus">Terms &amp; Conditions</a>
+                <a href="{{ route('affiliate-disclosure') }}" class="transition-colors hover:text-citrus">Affiliate Disclosure</a>
+            </nav>
         </div>
     </div>
 </footer>

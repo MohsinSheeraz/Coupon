@@ -1,0 +1,213 @@
+{
+ "slug": "wa-production",
+ "title": "Plugins and Sample Packs for Producers, for Less",
+ "excerpt": "Everything you need to know before you shop at W. A. Production, plus how to find the latest coupon codes and deals on DealzyCoup.",
+ "category": "Music & Audio",
+ "brand": "W. A. Production",
+ "readMinutes": 3,
+ "updated": "December 2026",
+ "stats": [
+  {
+   "value": "Since 2014",
+   "label": "sound-design label"
+  },
+  {
+   "value": "Free",
+   "label": "packs, templates, plugins"
+  },
+  {
+   "value": "Plugins",
+   "label": "MIDI, synths, mixing"
+  },
+  {
+   "value": "Bundles",
+   "label": "value collections"
+  },
+  {
+   "value": "Help Center",
+   "label": "manuals and guides"
+  }
+ ],
+ "blocks": [
+  {
+   "type": "h2",
+   "text": "About W. A. Production"
+  },
+  {
+   "type": "p",
+   "text": "W. A. Production is a sound-design label founded in 2014 by Redhead Roman in the Czech Republic. By its own account it was built without outside investment, and it grew thanks to support from producers around the world. It started with professional-quality sample packs and has since expanded into audio plugins, DAW templates, music production courses and other tools for electronic music producers."
+  },
+  {
+   "type": "p",
+   "text": "The company also gives a lot away. Its About page says it releases hundreds of free sample packs, FL Studio templates and even plugins, and publishes tutorials and blog posts every week."
+  },
+  {
+   "type": "h2",
+   "text": "What You Can Shop"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Category",
+    "What you will find"
+   ],
+   "rows": [
+    [
+     "Sample packs",
+     "Loops, one-shots, vocals and construction kits across genres such as Afro House, Tearout Dubstep, Bass Trap, Lofi and Drum & Bass."
+    ],
+    [
+     "MIDI plugins",
+     "Songwriting tools such as InstaComposer and InstaChord that generate melodies, chords and ideas."
+    ],
+    [
+     "Synths and presets",
+     "Instruments such as Babylon and ImPerfect, plus preset packs and soundsets for them."
+    ],
+    [
+     "Mixing and effects",
+     "Plugins for kick shaping, saturation, loop slicing and mixing, such as KickShaper, MixBoss and ChopBeast."
+    ],
+    [
+     "Bundles",
+     "Large value collections of plugins and sample packs, often released on promotion."
+    ],
+    [
+     "Free content",
+     "Free sample packs, FL Studio templates and free plugins."
+    ]
+   ]
+  },
+  {
+   "type": "note",
+   "text": "Product names and availability change often. Check the store for the current catalog."
+  },
+  {
+   "type": "h2",
+   "text": "W. A. Production Coupons and Deals on DealzyCoup"
+  },
+  {
+   "type": "p",
+   "text": "DealzyCoup collects the latest W. A. Production coupons and deals in one place. A **coupon** is a code you paste at checkout. A **deal** is a sale price or offer that applies without a code. Many music-software promotions are time-limited, so check the dates and what each offer covers."
+  },
+  {
+   "type": "h3",
+   "text": "How to Use a W. A. Production Coupon Code"
+  },
+  {
+   "type": "steps",
+   "items": [
+    "Search for **W. A. Production** on DealzyCoup.",
+    "Open the store page.",
+    "Choose a coupon marked **Code** and tap to reveal it.",
+    "Copy the code and open the W. A. Production website.",
+    "Add your plugins, sample packs or bundles to the cart.",
+    "Enter the code at checkout and confirm the discount before you pay."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Downloads, Licenses and Support"
+  },
+  {
+   "type": "p",
+   "text": "W. A. Production sells digital products, so there is no shipping. These are the main points from its Help Center:"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Topic",
+    "What it says"
+   ],
+   "rows": [
+    [
+     "Your account",
+     "Your purchases and plugin licenses are tied to your waproduction.com account."
+    ],
+    [
+     "Activating newer plugins",
+     "For recent plugins (2024 and later), open the plugin in your DAW, click Activate and sign in with your waproduction.com account. You can also download a license file from the My Licenses section of your account and activate offline."
+    ],
+    [
+     "Older plugins",
+     "Some plugins, such as Babylon, InstaComposer and InstaChord, need a license key entered inside the plugin, with an internet connection."
+    ],
+    [
+     "Lite and free plugins",
+     "Lite, CM and free plugins do not need a license or activation."
+    ],
+    [
+     "Help Center",
+     "Plugin manuals, installation guides, preset guides and compatibility articles, including Apple Silicon (M-series) Macs."
+    ],
+    [
+     "Third-party plugins",
+     "The store also sells plugins from other developers, such as United Plugins, MeldaProduction, Initial Audio and Imaginando. The Help Center explains how to redeem those licenses."
+    ],
+    [
+     "Contact",
+     "info@waproduction.com, or submit a request through the Help Center."
+    ]
+   ]
+  },
+  {
+   "type": "note",
+   "text": "Refund terms for digital products can be strict, so read the refund information on the W. A. Production website, or ask support, before you buy."
+  },
+  {
+   "type": "h2",
+   "text": "Smart Shopping Tips"
+  },
+  {
+   "type": "h2",
+   "text": "Frequently Asked Questions"
+  },
+  {
+   "type": "h3",
+   "text": "Does W. A. Production have free products?"
+  },
+  {
+   "type": "p",
+   "text": "Yes. According to its About page, it offers hundreds of free sample packs, FL Studio templates and some free plugins."
+  },
+  {
+   "type": "h3",
+   "text": "How do I activate a plugin?"
+  },
+  {
+   "type": "p",
+   "text": "Log in to your waproduction.com account, open the plugin in your DAW and activate it with your account or license key. The Help Center has step-by-step guides for each plugin."
+  },
+  {
+   "type": "h3",
+   "text": "Do I need an account?"
+  },
+  {
+   "type": "p",
+   "text": "An account is how you manage your purchases and plugin licenses, and newer plugins are activated by signing in with it."
+  },
+  {
+   "type": "h3",
+   "text": "What if a coupon code does not work?"
+  },
+  {
+   "type": "p",
+   "text": "Check the expiry date and what the offer covers, then try another code from the DealzyCoup store page."
+  }
+ ],
+ "cta": {
+  "heading": "Ready to level up your sound?",
+  "text": "Visit the W. A. Production page on DealzyCoup, pick a coupon or deal, and check out for less. New offers are added regularly, so bookmark the page and check back often."
+ },
+ "seo": {
+  "title": null,
+  "description": null,
+  "imageAlt": null
+ },
+ "image": {
+  "src": "/blogImages/wa-production.jpg",
+  "width": 1600,
+  "height": 666,
+  "alt": "W. A. Production coupons and deals on DealzyCoup"
+ }
+}

@@ -6,6 +6,7 @@ use App\Http\Controllers\Admin\OfferController;
 use App\Http\Controllers\Admin\SettingsController;
 use App\Http\Controllers\Admin\StoreController;
 use App\Http\Controllers\Auth\AdminLoginController;
+use App\Http\Controllers\BlogController;
 use App\Http\Controllers\ContactController;
 use App\Http\Controllers\HomeController;
 use App\Http\Controllers\PresenceController;
@@ -50,7 +51,13 @@ Route::get('/coupons', [PublicListingController::class, 'coupons'])->name('coupo
 Route::get('/deals', [PublicListingController::class, 'deals'])->name('deals.index');
 Route::get('/stores', [PublicListingController::class, 'stores'])->name('stores.index');
 Route::get('/stores/{store:slug}', [PublicStoreController::class, 'show'])->name('stores.show');
+Route::get('/blogs', [BlogController::class, 'index'])->name('blogs.index');
+Route::get('/blogs/{slug}', [BlogController::class, 'show'])->name('blogs.show');
 Route::get('/search', [PublicListingController::class, 'search'])->name('search');
+Route::view('/about', 'pages.legal.about')->name('about');
+Route::view('/privacy-policy', 'pages.legal.privacy-policy')->name('privacy-policy');
+Route::view('/terms', 'pages.legal.terms')->name('terms');
+Route::view('/affiliate-disclosure', 'pages.legal.affiliate-disclosure')->name('affiliate-disclosure');
 Route::get('/contact', [ContactController::class, 'create'])->name('contact');
 Route::post('/contact', [ContactController::class, 'store'])
     ->middleware('throttle:10,15')
