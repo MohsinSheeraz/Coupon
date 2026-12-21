@@ -41,10 +41,10 @@
                                 class="relative inline-flex cursor-pointer items-center gap-1 px-3 py-2 text-sm font-medium transition-colors {{ $isLinkActive($link) ? 'text-grape' : 'text-ink/70 hover:text-ink' }}"
                             >
                                 {{ $link['label'] }}
-                                <x-icon name="chevron-down" class="h-4 w-4 transition-transform duration-200 group-hover:rotate-180 group-focus-within:rotate-180" aria-hidden="true" />
+                                <x-icon name="chevron-down" class="h-4 w-4 transition-transform duration-200 group-hover:rotate-180 group-has-[:focus-visible]:rotate-180" aria-hidden="true" />
                                 <span class="absolute inset-x-3 -bottom-0.5 h-0.5 origin-left rounded-full bg-grape transition-transform duration-300 {{ $isLinkActive($link) ? 'scale-x-100' : 'scale-x-0 group-hover:scale-x-100' }}"></span>
                             </button>
-                            <div class="invisible absolute left-0 top-full z-50 min-w-44 pt-2 opacity-0 transition-all duration-150 group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100">
+                            <div class="invisible absolute left-0 top-full z-50 min-w-44 pt-2 opacity-0 transition-all duration-150 group-has-[:focus-visible]:visible group-has-[:focus-visible]:opacity-100 group-hover:visible group-hover:opacity-100">
                                 <div class="overflow-hidden rounded-2xl border border-[#e5e9df] bg-white p-1.5 shadow-[0_18px_40px_-18px_rgb(23_19_46/0.35)]">
                                     @foreach ($link['children'] as $child)
                                         <a

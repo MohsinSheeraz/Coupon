@@ -145,6 +145,12 @@
     });
   });
 
+  /* Back/forward cache can restore focus into the header; start every page view collapsed. */
+  window.addEventListener("pageshow", function () {
+    var header = document.getElementById("site-header");
+    if (header && header.contains(document.activeElement)) document.activeElement.blur();
+  });
+
   /* Search forms: ignore empty searches, trim the rest. */
   document.querySelectorAll("form[data-site-search]").forEach(function (form) {
     form.addEventListener("submit", function (event) {
