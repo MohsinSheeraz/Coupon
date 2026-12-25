@@ -53,7 +53,7 @@ class AdminLoginController extends Controller
         $request->session()->invalidate();
         $request->session()->regenerateToken();
 
-        return redirect()->route('login');
+        return redirect()->route('home')->with('status', 'You have been signed out.');
     }
 
     private function isConfigured(): bool

@@ -19,18 +19,28 @@
                 </p>
             </header>
 
-            <nav aria-label="Blog categories" class="mb-8 flex gap-2 overflow-x-auto pb-1">
+            <div class="chip-rail mb-8" data-chip-rail>
+            <button type="button" class="chip-rail-nav chip-rail-nav--previous" data-chip-prev aria-label="Previous categories" hidden>
+                <x-icon name="chevron-left" class="h-4 w-4" />
+            </button>
+            <nav aria-label="Blog categories" class="chip-rail-track" data-chip-track>
                 <a href="{{ route('blogs.index') }}"
+                   @if ($category === '') aria-current="page" @endif
                    class="whitespace-nowrap rounded-full border px-3.5 py-1.5 text-sm font-medium transition-colors {{ $category === '' ? 'border-ink bg-ink text-white' : 'bg-white text-gray-700 hover:border-grape hover:text-grape' }}">
                     All
                 </a>
                 @foreach ($categories as $name)
                     <a href="{{ route('blogs.index', ['category' => $name]) }}"
+                       @if ($category === $name) aria-current="page" @endif
                        class="whitespace-nowrap rounded-full border px-3.5 py-1.5 text-sm font-medium transition-colors {{ $category === $name ? 'border-ink bg-ink text-white' : 'bg-white text-gray-700 hover:border-grape hover:text-grape' }}">
                         {{ $name }}
                     </a>
                 @endforeach
             </nav>
+            <button type="button" class="chip-rail-nav chip-rail-nav--next" data-chip-next aria-label="More categories" hidden>
+                <x-icon name="chevron-right" class="h-4 w-4" />
+            </button>
+            </div>
 
             @if ($posts->isNotEmpty())
                 <div class="stagger grid gap-6 sm:grid-cols-2 lg:grid-cols-3">

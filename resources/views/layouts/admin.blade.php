@@ -129,5 +129,10 @@
     </script>
     <script src="{{ asset('js/site.js') }}?v={{ @filemtime(public_path('js/site.js')) }}" defer></script>
     @stack('scripts')
+    <script>
+        // A page restored from the back/forward cache is reloaded, so after signing out the
+        // back button asks the server again and goes to the login page instead of the old panel.
+        window.addEventListener('pageshow', (event) => { if (event.persisted) window.location.reload(); });
+    </script>
 </body>
 </html>

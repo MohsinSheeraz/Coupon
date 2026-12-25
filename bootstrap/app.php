@@ -2,6 +2,7 @@
 
 use App\Console\Commands\SyncAdmin;
 use App\Http\Middleware\EnsureAdmin;
+use App\Http\Middleware\PreventCachedPages;
 use App\Http\Middleware\TrackMetaPageView;
 use Illuminate\Foundation\Application;
 use Illuminate\Foundation\Configuration\Exceptions;
@@ -16,7 +17,7 @@ return Application::configure(basePath: dirname(__DIR__))
     )
     ->withCommands([SyncAdmin::class])
     ->withMiddleware(function (Middleware $middleware): void {
-        $middleware->alias(['admin' => EnsureAdmin::class]);
+        $middleware->alias(['admin' => EnsureAdmin::class, 'no-store' => PreventCachedPages::class]);
         $middleware->appendToGroup('web', TrackMetaPageView::class);
         $middleware->redirectGuestsTo(fn (Request $request) => route('login'));
 

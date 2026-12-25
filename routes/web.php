@@ -17,17 +17,17 @@ use App\Http\Controllers\PublicStoreController;
 use App\Http\Controllers\SitemapController;
 use Illuminate\Support\Facades\Route;
 
-Route::get('/login', [AdminLoginController::class, 'create'])->name('login');
+Route::get('/login', [AdminLoginController::class, 'create'])->middleware('no-store')->name('login');
 Route::post('/login', [AdminLoginController::class, 'store'])
     ->middleware('throttle:admin-login')
     ->name('login.attempt');
 Route::post('/logout', [AdminLoginController::class, 'destroy'])
-    ->middleware(['auth', 'admin'])
+    ->middleware(['auth', 'admin', 'no-store'])
     ->name('logout');
 
 Route::prefix('admin')
     ->name('admin.')
-    ->middleware(['auth', 'admin'])
+    ->middleware(['auth', 'admin', 'no-store'])
     ->group(function (): void {
         Route::get('/', AdminDashboardController::class)->name('dashboard');
         Route::get('settings', [SettingsController::class, 'edit'])->name('settings.edit');
@@ -42,7 +42,7 @@ Route::prefix('admin')
             ->where(['blog' => '[a-z0-9-]+']);
     });
 Route::get('/api/admin/presence', [AdminDashboardController::class, 'presence'])
-    ->middleware(['auth', 'admin'])
+    ->middleware(['auth', 'admin', 'no-store'])
     ->name('admin.presence');
 
 Route::get('/', HomeController::class)->name('home');

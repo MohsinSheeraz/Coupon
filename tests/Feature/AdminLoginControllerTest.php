@@ -88,9 +88,19 @@ class AdminLoginControllerTest extends TestCase
 
         $this->actingAs($admin)
             ->post(route('logout'))
-            ->assertRedirectToRoute('login');
+            ->assertRedirectToRoute('home');
 
         $this->assertGuest();
+    }
+
+    public function test_admin_pages_are_never_cached_by_the_browser(): void
+    {
+        config(['admin.username' => 'admin@example.com', 'admin.password' => 'private-password']);
+        $admin = User::factory()->create(['email' => 'admin@example.com']);
+
+        $response = $this->actingAs($admin)->get(route('admin.dashboard'))->assertOk();
+
+        $this->assertStringContainsString('no-store', (string) $response->headers->get('Cache-Control'));
     }
 
     public function test_login_is_rate_limited_after_five_attempts(): void

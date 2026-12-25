@@ -44,6 +44,24 @@
         @include('partials.footer')
     </div>
 
+    @if (session('status'))
+        <div data-flash-toast role="status" class="fixed inset-x-4 bottom-5 z-50 mx-auto flex max-w-sm items-center gap-3 rounded-2xl bg-ink px-4 py-3 text-sm font-medium text-white shadow-xl transition-opacity duration-300">
+            <span class="grid size-7 shrink-0 place-items-center rounded-full bg-citrus text-ink"><x-icon name="check" class="h-4 w-4" /></span>
+            <span class="flex-1">{{ session('status') }}</span>
+            <button type="button" data-flash-close aria-label="Dismiss" class="grid size-7 place-items-center rounded-full text-white/70 hover:bg-white/10 hover:text-white">
+                <x-icon name="x" class="h-4 w-4" />
+            </button>
+        </div>
+        <script>
+            (() => {
+                const toast = document.querySelector('[data-flash-toast]');
+                const hide = () => { toast.style.opacity = '0'; setTimeout(() => toast.remove(), 300); };
+                toast.querySelector('[data-flash-close]').addEventListener('click', hide);
+                setTimeout(hide, 5000);
+            })();
+        </script>
+    @endif
+
     <dialog id="offer-dialog" class="offer-dialog">
         <button type="button" class="offer-dialog-close" data-offer-close aria-label="Close offer details">
             <x-icon name="x" class="h-5 w-5" />

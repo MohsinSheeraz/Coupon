@@ -298,6 +298,40 @@
     });
   }
 
+  /* Category chip strips: arrows instead of a scrollbar, shown only when there is more to see. */
+  document.querySelectorAll("[data-chip-rail]").forEach(function (rail) {
+    var track = rail.querySelector("[data-chip-track]");
+    var previous = rail.querySelector("[data-chip-prev]");
+    var next = rail.querySelector("[data-chip-next]");
+    if (!track || !previous || !next) return;
+
+    var update = function () {
+      var maxScroll = track.scrollWidth - track.clientWidth;
+      var moreLeft = track.scrollLeft > 1;
+      var moreRight = track.scrollLeft < maxScroll - 1;
+      previous.hidden = !moreLeft;
+      next.hidden = !moreRight;
+      rail.toggleAttribute("data-more-left", moreLeft);
+      rail.toggleAttribute("data-more-right", moreRight);
+    };
+    var move = function (direction) {
+      track.scrollBy({ left: direction * Math.max(160, track.clientWidth * 0.7) });
+    };
+
+    previous.addEventListener("click", function () { move(-1); });
+    next.addEventListener("click", function () { move(1); });
+    track.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update, { passive: true });
+
+    var active = track.querySelector('[aria-current="page"]');
+    if (active && active.offsetLeft + active.offsetWidth > track.clientWidth) {
+      track.style.scrollBehavior = "auto";
+      track.scrollLeft = active.offsetLeft - 48;
+      track.style.scrollBehavior = "";
+    }
+    update();
+  });
+
   /* Popular stores carousel: touch scrolling plus looping arrow navigation. */
   document.querySelectorAll("[data-store-carousel]").forEach(function (carousel) {
     var track = carousel.querySelector("[data-store-track]");
