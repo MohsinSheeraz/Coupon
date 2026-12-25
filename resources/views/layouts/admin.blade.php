@@ -46,6 +46,10 @@
                     <x-icon name="badge-percent" class="h-5 w-5 shrink-0" />
                     <span data-sidebar-label>Deals</span>
                 </a>
+                <a href="{{ route('admin.blogs.index') }}" class="{{ request()->routeIs('admin.blogs.*') ? 'bg-dark-700 font-medium text-brand-400' : '' }} flex items-center gap-3 px-6 py-3">
+                    <x-icon name="square-pen" class="h-5 w-5 shrink-0" />
+                    <span data-sidebar-label>Blogs</span>
+                </a>
                 <a href="{{ route('admin.settings.edit') }}" class="{{ request()->routeIs('admin.settings.*') ? 'bg-dark-700 font-medium text-brand-400' : '' }} flex items-center gap-3 px-6 py-3">
                     <x-icon name="settings" class="h-5 w-5 shrink-0" />
                     <span data-sidebar-label>Settings</span>

@@ -38,7 +38,7 @@
                         <a href="{{ route('blogs.show', $post['slug']) }}" class="group block h-full rounded-3xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-grape focus-visible:ring-offset-4">
                             <article class="flex h-full flex-col overflow-hidden rounded-3xl border border-[#e5e9df] bg-white shadow-[0_8px_24px_-18px_rgba(34,39,32,0.35)] transition-all duration-300 group-hover:-translate-y-1 group-hover:border-[#b9c9ac]">
                                 @if (! empty($post['image']))
-                                    <div class="relative overflow-hidden bg-mist" style="aspect-ratio: {{ $post['image']['width'] }} / {{ $post['image']['height'] }}">
+                                    <div class="relative aspect-[2/1] overflow-hidden bg-mist">
                                         <img src="{{ $post['image']['src'] }}" width="{{ $post['image']['width'] }}" height="{{ $post['image']['height'] }}" alt="{{ $post['image']['alt'] }}" loading="lazy" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
                                         <span class="absolute left-4 top-4 rounded-full bg-white/90 px-3 py-1 text-xs font-semibold text-grape-deep">{{ $post['category'] }}</span>
                                     </div>

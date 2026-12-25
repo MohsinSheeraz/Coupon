@@ -1,0 +1,130 @@
+{
+ "slug": "budgetpetcare",
+ "title": "BudgetPetCare Coupons and Deals: Save on Pet Care",
+ "excerpt": "BudgetPetCare's Christmas Super Sale takes 35% off with code MERRY35. Here is how the code, cashback and shipping work.",
+ "category": "Pets",
+ "brand": "BudgetPetCare",
+ "readMinutes": 3,
+ "updated": "December 2026",
+ "lede": "Flea, tick and heartworm protection is a regular bill for most pet owners, and it adds up fast with more than one animal. BudgetPetCare is an online pet supply store, and its Christmas Super Sale currently takes 35% off with code MERRY35.",
+ "blocks": [
+  {
+   "type": "p",
+   "text": "The store sells supplies for dogs, cats, horses and birds. Brands include Simparica, Frontline, Bravecto, NexGard, Revolution, Heartgard and Seresto."
+  },
+  {
+   "type": "h2",
+   "text": "Current Offers"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Offer",
+    "What you get"
+   ],
+   "rows": [
+    [
+     "Christmas Super Sale, code MERRY35",
+     "35% off all orders"
+    ],
+    [
+     "Cashback",
+     "10% back as store credit"
+    ],
+    [
+     "Schedule & Save auto-orders",
+     "Extra 10% off"
+    ],
+    [
+     "Newsletter sign-up",
+     "10% off your first order"
+    ]
+   ]
+  },
+  {
+   "type": "note",
+   "text": "These come from BudgetPetCare's sale page, checked in December 2026. The page gives no end date for the sale and does not say whether these discounts combine, so check your cart total before paying."
+  },
+  {
+   "type": "h2",
+   "text": "How the 10% Cashback Works"
+  },
+  {
+   "type": "p",
+   "text": "The cashback is credit for a later order, not money back to your bank. It is added after your order ships, can cover up to 20% of a future purchase and can be used with discount codes. Returned or cancelled orders lose the credit."
+  },
+  {
+   "type": "h2",
+   "text": "How to Use the Code"
+  },
+  {
+   "type": "steps",
+   "items": [
+    "Pick the right product for your pet's species, age and weight.",
+    "Add it to your cart.",
+    "Enter **MERRY35** at checkout.",
+    "Confirm that the discount shows before you pay."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Shipping and Delivery"
+  },
+  {
+   "type": "list",
+   "bullet": true,
+   "items": [
+    "Shipping is free on US orders over $49. Smaller orders and orders outside the US pay $9.95.",
+    "US delivery usually takes 7 to 10 business days. International delivery takes 21 to 28 days after shipping.",
+    "If an order has not arrived within 5 weeks of shipping, the store will resend it or refund you."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Order a few weeks before your pet's next dose is due, so there is no gap in protection."
+  },
+  {
+   "type": "h2",
+   "text": "Quick Questions"
+  },
+  {
+   "type": "h3",
+   "text": "Is shipping always free?"
+  },
+  {
+   "type": "p",
+   "text": "No. It is free on US orders over $49."
+  },
+  {
+   "type": "h3",
+   "text": "Is there a money-back guarantee?"
+  },
+  {
+   "type": "p",
+   "text": "BudgetPetCare advertises a 100% satisfaction or money-back guarantee. Read the guarantee terms first."
+  },
+  {
+   "type": "h3",
+   "text": "Should I ask my vet?"
+  },
+  {
+   "type": "p",
+   "text": "Yes, before starting or switching any flea, tick, worm or heartworm treatment."
+  }
+ ],
+ "cta": {
+  "heading": "Find more BudgetPetCare deals",
+  "text": "Before you check out, visit the BudgetPetCare page on DealzyCoup for its latest coupons and deals. Sale codes change often, so use the one that is live on the day you order."
+ },
+ "seo": {
+  "title": null,
+  "description": null,
+  "imageAlt": null
+ },
+ "image": {
+  "src": "/blogImages/budgetpetcare.jpg",
+  "width": 1600,
+  "height": 900,
+  "alt": "BudgetPetCare coupons and deals on DealzyCoup"
+ }
+}

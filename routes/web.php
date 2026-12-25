@@ -1,6 +1,7 @@
 <?php
 
 use App\Http\Controllers\Admin\AdminDashboardController;
+use App\Http\Controllers\Admin\BlogController as AdminBlogController;
 use App\Http\Controllers\Admin\CategoryController;
 use App\Http\Controllers\Admin\OfferController;
 use App\Http\Controllers\Admin\SettingsController;
@@ -37,6 +38,8 @@ Route::prefix('admin')
         Route::resource('stores', StoreController::class)->except(['show']);
         Route::resource('coupons', OfferController::class)->except(['show'])->parameters(['coupons' => 'offer']);
         Route::resource('deals', OfferController::class)->except(['show'])->parameters(['deals' => 'offer']);
+        Route::resource('blogs', AdminBlogController::class)->except(['show'])
+            ->where(['blog' => '[a-z0-9-]+']);
     });
 Route::get('/api/admin/presence', [AdminDashboardController::class, 'presence'])
     ->middleware(['auth', 'admin'])
