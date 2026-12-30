@@ -1,0 +1,108 @@
+{
+ "slug": "aiper",
+ "title": "Aiper: Cordless Robots for a Cleaner Pool",
+ "excerpt": "Aiper's cordless pool robots compared, from the Scuba S1 to the EcoSurfer S2 skimmer, and how to pick the right one.",
+ "category": "Home & Garden",
+ "brand": "Aiper",
+ "readMinutes": 2,
+ "updated": "December 2026",
+ "lede": "A clean pool is lovely; scrubbing it is not. Aiper builds cordless robots that handle the floor, walls, waterline or surface, so you spend less time with a net and brush and more time enjoying the water.",
+ "blocks": [
+  {
+   "type": "h2",
+   "text": "Why Aiper"
+  },
+  {
+   "type": "p",
+   "text": "Aiper focuses on cordless robotic pool cleaning and smart, automated maintenance. No power cable trails across the water, and the range covers both underwater cleaners and surface skimmers."
+  },
+  {
+   "type": "h2",
+   "text": "Popular Models"
+  },
+  {
+   "type": "p",
+   "text": "Match the robot to your pool size and the mess you fight most."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Model",
+    "Cleans",
+    "Pool coverage (up to)",
+    "Good to know"
+   ],
+   "rows": [
+    [
+     "Scuba S1",
+     "Floor, walls, waterline",
+     "1,600 sq ft",
+     "Everyday underwater cleaning"
+    ],
+    [
+     "Scuba X1",
+     "Floor, walls, waterline",
+     "2,150 sq ft",
+     "5 L debris basket, charging dock"
+    ],
+    [
+     "Scuba X1 Pro Max",
+     "Floor, walls, waterline, surface",
+     "3,230 sq ft",
+     "Weighs 33.07 lb"
+    ],
+    [
+     "EcoSurfer S2",
+     "Water surface",
+     "Depends on layout",
+     "Solar charging, does not vacuum the floor"
+    ]
+   ]
+  },
+  {
+   "type": "note",
+   "text": "Specs come from Aiper's buying article."
+  },
+  {
+   "type": "h2",
+   "text": "Deals and Savings"
+  },
+  {
+   "type": "p",
+   "text": "Aiper runs seasonal sales and bundles that pair an underwater cleaner with a skimmer. Prices change often and differ by region, so check the official Aiper store and the Aiper coupons on DealzyCoup before you order."
+  },
+  {
+   "type": "h2",
+   "text": "Which One Should You Pick?"
+  },
+  {
+   "type": "list",
+   "bullet": true,
+   "items": [
+    "**Smaller in-ground pool:** start with the Scuba S1.",
+    "**Bigger pool or more debris:** look at the Scuba X1.",
+    "**Leaves landing all day:** add the EcoSurfer S2 skimmer.",
+    "**One robot for surface and underwater:** consider the Scuba X1 Pro Max."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Measure your pool and confirm compatibility on the product page first."
+  }
+ ],
+ "cta": {
+  "heading": "Ready for an easier swim season?",
+  "text": "Check the latest Aiper coupons and deals on DealzyCoup before you buy."
+ },
+ "seo": {
+  "title": null,
+  "description": null,
+  "imageAlt": null
+ },
+ "image": {
+  "src": "/blogImages/aiper.jpg",
+  "width": 612,
+  "height": 325,
+  "alt": "Aiper coupons and deals on DealzyCoup"
+ }
+}

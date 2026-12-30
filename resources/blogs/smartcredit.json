@@ -1,0 +1,93 @@
+{
+ "slug": "smartcredit",
+ "title": "SmartCredit Review 2026: Plans, Prices and Features",
+ "excerpt": "SmartCredit's Basic and Premium plans compared: prices, credit report coverage and whether it is worth paying for.",
+ "category": "Finance",
+ "brand": "SmartCredit",
+ "readMinutes": 2,
+ "updated": "December 2026",
+ "lede": "SmartCredit is a paid service that helps you monitor your credit and plan improvements.",
+ "blocks": [
+  {
+   "type": "note",
+   "text": "Disclosure: DealzyCoup may earn a commission if you sign up through links on this page."
+  },
+  {
+   "type": "h2",
+   "text": "Key Features"
+  },
+  {
+   "type": "list",
+   "bullet": true,
+   "items": [
+    "Monthly credit report, credit monitoring and a Future Credit Score tool",
+    "A monthly credit plan and best pay-down dates",
+    "Money Manager and data broker profile removals",
+    "$1 million fraud insurance"
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Pricing"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Plan",
+    "Monthly",
+    "Yearly (first 12 months)"
+   ],
+   "rows": [
+    [
+     "Basic",
+     "$24.95",
+     "$189 (regular $299)"
+    ],
+    [
+     "Premium",
+     "$27.95",
+     "$239 (regular $335)"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "The yearly offer is listed as limited-time. Check the final price at checkout."
+  },
+  {
+   "type": "h2",
+   "text": "Basic or Premium?"
+  },
+  {
+   "type": "p",
+   "text": "**Basic** includes a TransUnion report only, with 5 Actions, such as reporting fraud or requesting negative mark removals."
+  },
+  {
+   "type": "p",
+   "text": "**Premium** covers TransUnion, Equifax and Experian, with unlimited Actions. It is the better fit if you are preparing for a mortgage or car loan."
+  },
+  {
+   "type": "h2",
+   "text": "Is It Worth It?"
+  },
+  {
+   "type": "p",
+   "text": "SmartCredit makes sense if you will actively use its planning tools. If you only want to glance at your score, a free service may be enough. Score changes are estimates and results are not guaranteed."
+  }
+ ],
+ "cta": {
+  "heading": "Check current SmartCredit plans",
+  "text": "Visit the SmartCredit page on DealzyCoup for the latest offers before you sign up."
+ },
+ "seo": {
+  "title": null,
+  "description": null,
+  "imageAlt": null
+ },
+ "image": {
+  "src": "/blogImages/smartcredit.jpg",
+  "width": 1600,
+  "height": 900,
+  "alt": "SmartCredit coupons and deals on DealzyCoup"
+ }
+}

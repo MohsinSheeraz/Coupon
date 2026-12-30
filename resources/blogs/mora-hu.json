@@ -1,0 +1,157 @@
+{
+ "slug": "mora-hu",
+ "title": "A Story Under the Tree: Mora.hu Book Deals Up to 60% Off",
+ "excerpt": "Mora.hu's holiday sales take up to 60% off selected books and up to 50% off bundles until January 10, 2027.",
+ "category": "Books",
+ "brand": "Mora.hu",
+ "readMinutes": 2,
+ "updated": "December 2026",
+ "lede": "Toys get broken and sweets get eaten, but a good book gets asked for again at bedtime. Mora.hu is the online store of Móra, a Hungarian publisher founded in 1950 and known for children's and young adult books.",
+ "blocks": [
+  {
+   "type": "p",
+   "text": "Its holiday sales are still running: up to 60% off selected books and a bundle offer of up to 50% off, both until January 10, 2027. The shop is in Hungarian and prices are in forints (Ft)."
+  },
+  {
+   "type": "h2",
+   "text": "Two Sales to Know"
+  },
+  {
+   "type": "h3",
+   "text": "1. Christmas bundle: the more you pick, the more you save"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Books from the offer list",
+    "Discount off original price"
+   ],
+   "rows": [
+    [
+     "2",
+     "30%"
+    ],
+    [
+     "3",
+     "35%"
+    ],
+    [
+     "4",
+     "40%"
+    ],
+    [
+     "5 or more",
+     "50%"
+    ]
+   ]
+  },
+  {
+   "type": "h3",
+   "text": "2. Holiday book sale"
+  },
+  {
+   "type": "p",
+   "text": "30% to 60% off selected titles, for private buyers."
+  },
+  {
+   "type": "note",
+   "text": "Both run while stock lasts. Promotions cannot be combined, and no extra coupon applies to sale items."
+  },
+  {
+   "type": "h2",
+   "text": "Sale Picks"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Book",
+    "Was",
+    "Now"
+   ],
+   "rows": [
+    [
+     "Mancs Őrjárat (Paw Patrol) – Kalandra fel!",
+     "1,499 Ft",
+     "600 Ft"
+    ],
+    [
+     "Vakond és a televízió (the Little Mole)",
+     "2,699 Ft",
+     "1,350 Ft"
+    ],
+    [
+     "Télország, by Weöres Sándor",
+     "1,999 Ft",
+     "1,000 Ft"
+    ],
+    [
+     "A Mikulás és manói – Karácsonyi rumli",
+     "2,499 Ft",
+     "1,250 Ft"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Delivery and Payment"
+  },
+  {
+   "type": "list",
+   "bullet": true,
+   "items": [
+    "Foxpost lockers and GLS delivery are free above 15,001 Ft. Price-fixed books do not count toward that total.",
+    "GLS home delivery takes 1 to 3 working days.",
+    "Delivery is mainly within Hungary. Shipping abroad is priced by country and weight at checkout.",
+    "You can pay online by card, and cash on delivery is available for a fee.",
+    "You can withdraw from a purchase within 14 working days of receiving it, but you pay the return shipping."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Details are in the ordering and shipping terms."
+  },
+  {
+   "type": "h2",
+   "text": "Quick Questions"
+  },
+  {
+   "type": "h3",
+   "text": "Do I need a coupon code?"
+  },
+  {
+   "type": "p",
+   "text": "No. The sale prices and bundle discounts are part of the offers."
+  },
+  {
+   "type": "h3",
+   "text": "Are the books in English?"
+  },
+  {
+   "type": "p",
+   "text": "Most of the catalogue is Hungarian. The store has a separate foreign-language section."
+  },
+  {
+   "type": "h3",
+   "text": "Is it too late for a gift?"
+  },
+  {
+   "type": "p",
+   "text": "Christmas has passed, but the sales run to January 10, so there is still time for birthdays and winter reading."
+  }
+ ],
+ "cta": {
+  "heading": "See Mora.hu deals on DealzyCoup",
+  "text": "Visit the Mora.hu page on DealzyCoup before you order. Pick five books, and the bundle discount does the rest."
+ },
+ "seo": {
+  "title": null,
+  "description": null,
+  "imageAlt": null
+ },
+ "image": {
+  "src": "/blogImages/mora-hu.jpg",
+  "width": 1600,
+  "height": 900,
+  "alt": "Mora.hu coupons and deals on DealzyCoup"
+ }
+}

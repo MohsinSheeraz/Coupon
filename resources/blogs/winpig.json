@@ -1,0 +1,94 @@
+{
+ "slug": "winpig",
+ "title": "WinPig Review: Quizzes and Prize Draws for $2.99 a Month",
+ "excerpt": "How WinPig's $2.99 monthly membership works, the prizes listed for January 2027, and what to know before you join.",
+ "category": "Entertainment",
+ "brand": "WinPig",
+ "readMinutes": 2,
+ "updated": "December 2026",
+ "lede": "Like quizzes and the chance of a prize? WinPig combines the two in one monthly membership. For $2.99 a month, members get access to its quizzes and raffles.",
+ "blocks": [
+  {
+   "type": "note",
+   "text": "Disclosure: DealzyCoup may earn a commission if you sign up through links on this page."
+  },
+  {
+   "type": "h2",
+   "text": "How It Works"
+  },
+  {
+   "type": "steps",
+   "items": [
+    "Subscribe for $2.99 a month.",
+    "Play quizzes and enter raffles.",
+    "Claim your prize if you win."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Prizes Listed (December 2026)"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Prize",
+    "Region",
+    "Draw date"
+   ],
+   "rows": [
+    [
+     "$100 Amazon Gift Card",
+     "US",
+     "4 Jan 2027"
+    ],
+    [
+     "$25 Amazon Gift Card",
+     "US",
+     "4 Jan 2027"
+    ],
+    [
+     "Portable Handheld Turbo Fan",
+     "UK & US",
+     "4 Jan 2027"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Know Before You Join"
+  },
+  {
+   "type": "list",
+   "bullet": true,
+   "items": [
+    "You need an active subscription both at entry and at the draw.",
+    "Payments run through GoCardless Direct Debit, and you can cancel any time.",
+    "Prizes must be claimed within 7 to 90 days, depending on the deadline given.",
+    "Winning is never guaranteed, so only spend what you are comfortable with."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Our Verdict"
+  },
+  {
+   "type": "p",
+   "text": "WinPig is a low-cost option for people who enjoy quizzes for fun. Read the terms and check that prize draws like this are allowed where you live."
+  }
+ ],
+ "cta": {
+  "heading": "Explore WinPig",
+  "text": "Visit the WinPig page on DealzyCoup for the latest offers before you subscribe."
+ },
+ "seo": {
+  "title": null,
+  "description": null,
+  "imageAlt": null
+ },
+ "image": {
+  "src": "/blogImages/winpig.jpg",
+  "width": 1536,
+  "height": 1024,
+  "alt": "WinPig coupons and deals on DealzyCoup"
+ }
+}

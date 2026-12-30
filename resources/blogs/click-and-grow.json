@@ -1,0 +1,152 @@
+{
+ "slug": "click-and-grow",
+ "title": "Click & Grow: Grow Fresh Herbs at Home",
+ "excerpt": "How Click & Grow's smart indoor gardens work, which model to pick, and the holiday deals running now.",
+ "category": "Home & Garden",
+ "brand": "Click & Grow",
+ "readMinutes": 2,
+ "updated": "December 2026",
+ "lede": "Click & Grow lets you grow fresh basil, mint or tomatoes on your kitchen counter, even if you have never gardened. You need no balcony, no soil mixing and no green thumb. The brand's smart indoor gardens handle light and watering for you, so care takes a few minutes a month.",
+ "blocks": [
+  {
+   "type": "h2",
+   "text": "How It Works"
+  },
+  {
+   "type": "p",
+   "text": "Getting started takes three simple steps:"
+  },
+  {
+   "type": "steps",
+   "items": [
+    "Drop the pre-seeded Plant Pods into the garden.",
+    "Refill the water every few weeks.",
+    "Harvest fresh leaves whenever you cook."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Built-in LED grow lights and automatic watering do the daily work. The pods already hold seeds and nutrients, so there are no filters or plant food to buy. The company says its pods contain no pesticides, fungicides or insecticides."
+  },
+  {
+   "type": "p",
+   "text": "Pre-seeded pods also carry a lifetime sprouting guarantee: Click & Grow replaces any that do not grow. Want to plant your own seeds? Use the Grow Anything pods, which the guarantee does not cover."
+  },
+  {
+   "type": "h2",
+   "text": "Pick Your Garden"
+  },
+  {
+   "type": "p",
+   "text": "The right model depends on how many plants you want at once."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Garden",
+    "Plants",
+    "Best for",
+    "Sale price (regular)"
+   ],
+   "rows": [
+    [
+     "Smart Garden 3",
+     "3",
+     "Beginners, small spaces, gifts",
+     "$99.96 ($124.95)"
+    ],
+    [
+     "Smart Garden 9",
+     "9",
+     "Fresh herbs every day",
+     "$199.96 ($249.95)"
+    ],
+    [
+     "Smart Garden 9 PRO",
+     "9",
+     "App and touch light control",
+     "$239.96 ($299.95)"
+    ],
+    [
+     "Smart Garden 27",
+     "27",
+     "Larger harvests, stacked design",
+     "$719.96 ($899.95)"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Popular pods include basil, cilantro, peppermint, rosemary, parsley, thyme, dill and green onion. A 3-pack costs $11.96 on sale (regular $14.95)."
+  },
+  {
+   "type": "h2",
+   "text": "Holiday Deals Right Now"
+  },
+  {
+   "type": "p",
+   "text": "Click & Grow is running a holiday sale with 20% off sitewide and bigger savings on bundles. Orders over $30 ship free."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Bundle",
+    "Sale price (regular)",
+    "Saving"
+   ],
+   "rows": [
+    [
+     "Smart Garden 3 gift bundle, with a year of basil, green onion and yellow mini tomato pods",
+     "$99.95 ($154.85)",
+     "35%"
+    ],
+    [
+     "Smart Garden 9 PRO Holiday Bundle, with half a year of herb, lettuce and tomato pods",
+     "$229.95 ($344.80)",
+     "33%"
+    ],
+    [
+     "Best gift under $200",
+     "$199.95 ($294.80)",
+     "32%"
+    ],
+    [
+     "Holiday Herb Bundle",
+     "$29.95 ($44.85)",
+     "33%"
+    ]
+   ]
+  },
+  {
+   "type": "note",
+   "text": "Prices are in US dollars, checked on 26 December 2026 on the official shop. The page shows no end date, so check the price before you order."
+  },
+  {
+   "type": "h2",
+   "text": "Is It Right for You?"
+  },
+  {
+   "type": "p",
+   "text": "Click & Grow suits busy cooks, apartment dwellers and anyone shopping for a practical gift. Start with the Smart Garden 3 if you are new. Choose the Smart Garden 9 if you cook with herbs most days."
+  },
+  {
+   "type": "p",
+   "text": "Remember the ongoing cost: you will buy new pods as plants finish. With that in mind, it is an easy way to keep something green and tasty within reach all year."
+  }
+ ],
+ "cta": {
+  "heading": "Ready to grow?",
+  "text": "Check the latest Click & Grow coupons and deals on DealzyCoup before you buy."
+ },
+ "seo": {
+  "title": null,
+  "description": null,
+  "imageAlt": null
+ },
+ "image": {
+  "src": "/blogImages/click-and-grow.jpg",
+  "width": 1600,
+  "height": 800,
+  "alt": "Click & Grow coupons and deals on DealzyCoup"
+ }
+}

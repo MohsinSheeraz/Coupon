@@ -1,0 +1,89 @@
+{
+ "slug": "world-of-tanks",
+ "title": "World of Tanks: A Beginner's Guide",
+ "excerpt": "What World of Tanks is, how the tank classes and game modes work, and tips for your first battles.",
+ "category": "Gaming",
+ "brand": "World of Tanks",
+ "readMinutes": 2,
+ "updated": "December 2026",
+ "lede": "World of Tanks is Wargaming's free-to-play, team-based tank action game for PC. You command armoured vehicles from the mid-20th century and fight other players on maps inspired by places around the world.",
+ "blocks": [
+  {
+   "type": "p",
+   "text": "The official site says more than 200 million players have joined, with over 600 tanks to play."
+  },
+  {
+   "type": "h2",
+   "text": "Choose Your Tank Class"
+  },
+  {
+   "type": "list",
+   "bullet": true,
+   "items": [
+    "**Light tanks:** fast vehicles, well suited to scouting.",
+    "**Medium tanks:** flexible all-rounders.",
+    "**Heavy tanks:** strong armour for leading the fight.",
+    "**Tank destroyers:** powerful guns that work well from good cover.",
+    "**SPGs:** long-range artillery that supports the team using a top-down view."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Game Modes"
+  },
+  {
+   "type": "list",
+   "bullet": true,
+   "items": [
+    "**Random Battles:** two teams of 15 players face each other.",
+    "**Ranked Battles:** skilled players compete to climb the ranks.",
+    "**Frontline:** a seasonal 30 vs 30 mode on large maps.",
+    "**Stronghold and Global Map:** clan players fight for resources and territory."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Tips for New Players"
+  },
+  {
+   "type": "steps",
+   "items": [
+    "Start with the in-game tutorial or training.",
+    "Use cover and avoid rushing ahead alone.",
+    "Watch the minimap to see where your team needs help.",
+    "Learn one or two tank classes before trying them all."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Codes and Deals"
+  },
+  {
+   "type": "p",
+   "text": "World of Tanks is free to play, with optional purchases. Invite codes are generally for new accounts, while bonus codes can have their own rules. Both can expire or be limited to one region, so check the terms before relying on an offer."
+  },
+  {
+   "type": "h2",
+   "text": "How to Start"
+  },
+  {
+   "type": "p",
+   "text": "Visit the official World of Tanks website, create an account, download the game and complete the training. Choose the correct server for your region."
+  }
+ ],
+ "cta": {
+  "heading": "Ready to roll out?",
+  "text": "Check the World of Tanks page on DealzyCoup for current codes and deals, and read each offer's terms first."
+ },
+ "seo": {
+  "title": null,
+  "description": null,
+  "imageAlt": null
+ },
+ "image": {
+  "src": "/blogImages/world-of-tanks.jpg",
+  "width": 1194,
+  "height": 1176,
+  "alt": "World of Tanks coupons and deals on DealzyCoup"
+ }
+}
