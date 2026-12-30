@@ -61,7 +61,7 @@ class AdminBlogControllerTest extends TestCase
             ->assertSee('<strong>useful</strong>', false)
             ->assertSee('Second tip');
 
-        $this->get(route('blogs.index'))->assertSee(route('blogs.show', 'test-store-deals'), false);
+        $this->get(route('blogs.index', ['category' => 'Software']))->assertSee(route('blogs.show', 'test-store-deals'), false);
     }
 
     public function test_draft_articles_are_not_public(): void

@@ -6,7 +6,7 @@
 
 @section('content')
     <div class="container mx-auto px-4 py-12">
-        <section class="mx-auto max-w-6xl">
+        <section class="mx-auto max-w-7xl">
             <header class="mb-8 max-w-2xl">
                 <p class="mb-3 inline-flex items-center gap-2 rounded-full border border-[#dce3d4] bg-white px-3 py-1.5 text-xs font-semibold uppercase tracking-wider text-[#5b7048]">
                     <x-icon name="sparkles" class="h-4 w-4" aria-hidden="true" /> DealzyCoup Blog
@@ -42,8 +42,14 @@
             </button>
             </div>
 
+            @if ($posts->hasPages())
+                <div class="listing-pagination-row mb-6 justify-end">
+                    @include('partials.listing-pagination', ['paginator' => $posts, 'pageSelectId' => 'blogs-page-select'])
+                </div>
+            @endif
+
             @if ($posts->isNotEmpty())
-                <div class="stagger grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+                <div class="stagger grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
                     @foreach ($posts as $post)
                         <a href="{{ route('blogs.show', $post['slug']) }}" class="group block h-full rounded-3xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-grape focus-visible:ring-offset-4">
                             <article class="flex h-full flex-col overflow-hidden rounded-3xl border border-[#e5e9df] bg-white shadow-[0_8px_24px_-18px_rgba(34,39,32,0.35)] transition-all duration-300 group-hover:-translate-y-1 group-hover:border-[#b9c9ac]">

@@ -10,17 +10,34 @@ class BlogPagesTest extends TestCase
 {
     use RefreshDatabase;
 
-    public function test_blog_hub_lists_every_article_as_a_card(): void
+    public function test_blog_hub_lists_every_article_across_its_pages(): void
     {
         $posts = app(BlogRepository::class)->all();
 
         $this->assertGreaterThanOrEqual(13, $posts->count());
 
-        $response = $this->get(route('blogs.index'))->assertOk();
+        foreach ($posts->chunk(16)->values() as $index => $pagePosts) {
+            $response = $this->get(route('blogs.index', ['page' => $index + 1]))->assertOk();
 
-        foreach ($posts as $post) {
-            $response->assertSee(route('blogs.show', $post['slug']), false);
+            foreach ($pagePosts as $post) {
+                $response->assertSee(route('blogs.show', $post['slug']), false);
+            }
         }
+    }
+
+    public function test_blog_hub_shows_sixteen_articles_per_page(): void
+    {
+        $total = app(BlogRepository::class)->all()->count();
+        $this->assertGreaterThan(16, $total);
+
+        $firstPage = $this->get(route('blogs.index'))->assertOk()->assertSee('aria-label="Pagination"', false);
+        $this->assertSame(16, substr_count($firstPage->getContent(), 'min read</span>'));
+
+        $lastPage = (int) ceil($total / 16);
+        $this->get(route('blogs.index', ['page' => 999]))
+            ->assertOk()
+            ->assertSee('aria-current="page"', false)
+            ->assertSee(route('blogs.index', ['page' => $lastPage]), false);
     }
 
     public function test_blog_hub_can_be_filtered_by_category(): void
@@ -69,7 +86,7 @@ class BlogPagesTest extends TestCase
 
     public function test_blog_cards_show_their_images(): void
     {
-        $this->get(route('blogs.index'))
+        $this->get(route('blogs.index', ['category' => 'Smart Home']))
             ->assertOk()
             ->assertSee('/blogImages/meross-review-smart-home-homekit-alexa-google.jpg', false);
 
